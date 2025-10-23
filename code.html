@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Minitude - Petite Fashion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Poppins:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        cream: "#F5E9DA",
+                        "light-brown": "#C19A6B",
+                        mahogany: "#4A2E0F",
+                        white: "#FFFFFF",
+                        "primary": "#5C0000",
+                        "background-light": "#F5E9DA",
+                        "background-dark": "#211411",
+                        "text-light": "#3a3a3a",
+                        "text-dark": "#e0e0e0"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"],
+                        "heading": ["Poppins", "sans-serif"],
+                        "body": ["Poppins", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-cream font-body text-text-light">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-cream z-10">
+<button class="text-text-light flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-2xl font-bold text-center flex-1 text-mahogany font-heading">Minitude</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-text-light gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col md:flex-row">
+<div class="flex flex-col md:flex-row flex-grow">
+<aside class="w-full md:w-2/5 p-4 bg-cream md:border-r border-light-brown/20 md:sticky md:top-[72px] self-start">
+<h2 class="text-lg font-bold text-mahogany font-heading mb-4">Filters</h2>
+<div class="space-y-4">
+<div>
+<h3 class="font-semibold text-mahogany font-heading mb-2">Category</h3>
+<ul class="space-y-1">
+<li><a class="text-text-light hover:text-mahogany" href="#">Dresses</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Tops</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Jeans</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Outerwear</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Skirts</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-mahogany font-heading mb-2">Size</h3>
+<div class="flex flex-wrap gap-2">
+<button class="flex h-8 w-10 shrink-0 items-center justify-center rounded-lg border border-light-brown/50 bg-light-brown/20 text-sm font-medium text-mahogany transition-colors hover:bg-light-brown/30">XXS</button>
+<button class="flex h-8 w-10 shrink-0 items-center justify-center rounded-lg border border-light-brown/50 bg-light-brown/20 text-sm font-medium text-mahogany transition-colors hover:bg-light-brown/30">XS</button>
+<button class="flex h-8 w-10 shrink-0 items-center justify-center rounded-lg border border-light-brown/50 bg-white text-sm font-medium text-mahogany transition-colors hover:bg-light-brown/30">S</button>
+<button class="flex h-8 w-10 shrink-0 items-center justify-center rounded-lg border border-light-brown/50 bg-white text-sm font-medium text-mahogany transition-colors hover:bg-light-brown/30">M</button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-mahogany font-heading mb-2">Color</h3>
+<div class="flex flex-wrap gap-2">
+<button class="h-8 w-8 rounded-full border border-light-brown/50 bg-white"></button>
+<button class="h-8 w-8 rounded-full border border-light-brown/50 bg-black"></button>
+<button class="h-8 w-8 rounded-full border border-light-brown/50 bg-[#3B82F6]"></button>
+<button class="h-8 w-8 rounded-full border border-light-brown/50 bg-[#EC4899] ring-2 ring-mahogany ring-offset-2 ring-offset-cream"></button>
+<button class="h-8 w-8 rounded-full border border-light-brown/50 bg-[#F59E0B]"></button>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-mahogany font-heading mb-2">Material</h3>
+<ul class="space-y-1">
+<li><a class="text-text-light hover:text-mahogany" href="#">Cotton</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Silk</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Denim</a></li>
+<li><a class="text-text-light hover:text-mahogany" href="#">Wool</a></li>
+</ul>
+</div>
+</div>
+</aside>
+<div class="w-full md:w-3/5 p-4">
+<div class="grid grid-cols-2 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing a cropped blazer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSZrL9JZZ6dEhYQslxkoLwWlFGpAAvvdMXgZpIzbEutVofw9wTf3s8jYgMa9kKgIrMTLJHyak-ZLzJO1VYBtVuCodfbUXBHE40UMUEfyZM2cf2qAt3sCISdLpOt9dq85bxdVfwfliG9yPneExt5TF5MgP718wqQSd7Q8lWITu2hSxuUqExO4uhrvVCTUjWXQ3SAyho7hbtnY8AV_QSckwe_cmKkU7XJTeuSMWTsJzOlY3Q00pBqyMKcuVnW8wLEiQXsPtNcpGwHIM");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Audrey Cropped Blazer</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$120.00</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing high-waisted jeans" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvayOSde9_O90Oj7ShDJwl0aV5RXlauABVMubhdZce6pqsynOjUBMOC23ZFJ38MVf_GxUMkdlW4x9We2fwnQ6MLmRGg6oSsnVbV6Eyr-E7JKxXEKlRGWl2GUmkwt6S3V14uOft4mbR78YO-rRJehyzyDIIsMnRnuYX_XvvUpzeUkXdbmXkOuvHb3c2jI0pFZSzhdVDu0jHCkmMeyyMqoZyw2VUCJqwEJrokFNOPJpd2DdmqCM70BM-y0o9GMQocC3PW3qdDybmx1A");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Perfect High-Waisted Jeans</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$89.99</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing a silk blouse" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdRGTU1BRIs7phunI6wcNDCnkupFpOSPhmjJ3lC7k0nFXO3FyHwLez297FClPcyC0xF2dgONLKiSq2XzaiurRfpVWXNe4G29nr6DMFwE68Ts0nSAOhuVhdPtM69S9x-e5IQ9LSQB5ZpzhqZlT2y0CSP_xr9n1plhnzAFHeLb10hrOdwfGDt1gBLdNeIYJdnw9pmGM1XziBQ3IaFDW3v9WsHmap-BXhCHDxAn794IJBRi36D9DMIHJErmxGW_MGiE-kQQ3JkyyTOgM");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Classic Silk Blouse</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$75.50</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing a midi skirt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjq-jsrELCGCS9hnuGMcIHfjNzvIDKz4MsAfLz3qPcrvRlBvatCwWr85snmCnw9dACaQbIXur3aEKioBQgmzYfPpRJf53RyfsXbdt_zBDIoXug7aZSF-xqkg9CDrllTIQ7I94tesMDycPMdpwmJ3We8o2laUNm7atxSembXHi1OHkBfPDv0fbzzGR8SgD3arMqsj5SwZeztAElr1GwvknDvqJb-NhENIUEqWhVhtZY6hCw4zoabkbPHaVl3Y3GBp7NXugyLNfPZLk");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Effortless Midi Skirt</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$95.00</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing a floral dress" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7JQ5UdJ3yRYTAYP4uWmL3t68td6XruFa_inBuYONvs9e_SwuHGgP2nFYhpEI7Qkn_lNWmmK4Jzx3PFGtcNrRusVm9mBChHvotiii7OA9foazpPGi1BV0M-JViLvKuhYuuArngxX2auK9O2SdQw1hDiq30x5ESLJJ77dTZOqlEdc-Pp4xk-iuuP7zeH9oRGXGf_7a4sL5xz_6Kyu4gLe9LcM10OOIV1bp3lq8-a9u8iej1E4K1C3LKvJqSKlZMX4VUsJdulGyNjxw");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Summer Floral Dress</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$110.00</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-lg overflow-hidden shadow-sm group-hover:shadow-xl transition-all duration-300">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-300" data-alt="Model wearing a trench coat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfKms22D3vk4aQFuNMZD1SbVBis0530p1-g2DP_f9_pSlnOw14sq2apLWkpCWVnJmhhScJKp0EzgIIAqh9vf5zSxcRSXsD8tyBiSs88YUTvI4HYf5vZtBrNqdzePCloYjqjM0OWLc_zJk5hPte6w_-c2U_DMwAdFxTDgV2vweIH7NegXMZYrx_BHMQxJ1WvMCfLFrP0um0k6VlD3T0hRpGg2Ac06Wd1yNq9Rb305lAelBZkv0vg4BjZQ5GGywoqHpROUMkroFVGRA");'></div>
+</div>
+<div class="text-center">
+<p class="text-text-light text-base font-medium leading-normal font-body">The Essential Trench Coat</p>
+<p class="text-gray-600 text-sm font-normal leading-normal font-body">$185.00</p>
+<button class="mt-2 w-full h-10 shrink-0 items-center justify-center gap-x-2 rounded-md bg-mahogany px-4 text-white text-sm font-medium leading-normal shadow-md hover:bg-mahogany/90 transition-colors font-body">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="flex gap-2 border-t border-light-brown/50 bg-white px-4 pb-3 pt-2 sticky bottom-0 z-20">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-600" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em] font-body">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-mahogany" href="#">
+<span class="material-symbols-outlined font-bold">store</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em] font-body">Shop</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-600" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em] font-body">New</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-600" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em] font-body">Wishlist</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-600" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em] font-body">Profile</p>
+</a>
+</footer>
+</div>
+
+</body></html>
